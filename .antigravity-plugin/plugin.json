@@ -1,6 +1,6 @@
 {
   "name": "grader",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "서술형 채점 앱에 연결해 문제 등록, 채점 관리, 학생 통계를 말로 합니다",
   "author": { "name": "acb0808" }
 }
