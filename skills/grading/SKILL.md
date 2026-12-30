@@ -25,7 +25,7 @@ description: 서술형 채점 앱에서 문제 등록, 오늘 할당, 답안 채
 
 - 먼저 `list_attention`을 본다. 문제를 못 찾은 답안은 `get_answer`와 `view_photo`로 읽어 맞는 문제를 찾고 `regrade`에 `problemId`를 넣는다.
 - 점수를 검토할 때는 `get_answer`, `view_photo`, `get_problem`을 함께 보고, 판독이 사진과 다른지부터 확인한다. 고칠 점수와 근거를 보여 주고 확인받은 뒤 `set_points`를 부른다.
-- 이 컴퓨터에 있는 답안 사진을 채점하려면 `photo_upload_link`로 올리고 `submit_answer`를 부른다. 사진마다 누구의 답안인지 먼저 확인한다.
+- 이 컴퓨터에 있는 답안 사진을 채점하려면 `photo_upload_link`로 올리고 `submit_answer`를 부른다. 사진마다 누구의 답안인지 먼저 확인한다. 한 학생의 답안지는 여러 장이어도, 한 장에 여러 문제가 있어도 한 번에 낸다. 문제별로 나누는 일은 서버가 한다.
 - `regrade`와 `submit_answer`는 답안마다 AI 비용이 든다. 여러 개면 개수를 말하고 확인받는다.
 
 ## 통계와 보고서
