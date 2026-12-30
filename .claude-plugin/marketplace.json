@@ -1,0 +1,8 @@
+{
+  "name": "free-response-grader",
+  "description": "서술형 채점 앱을 Claude로 쓰는 플러그인",
+  "owner": { "name": "acb0808" },
+  "plugins": [
+    { "name": "grader", "source": "./plugins/grader", "description": "말로 문제를 등록하고, 채점을 관리하고, 학생 통계를 냅니다" }
+  ]
+}
