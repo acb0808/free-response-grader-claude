@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "grader": { "serverUrl": "https://free-response-grader-demo.vercel.app/api/mcp" }
+  }
+}
