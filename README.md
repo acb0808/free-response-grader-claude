@@ -1,6 +1,6 @@
 # 서술형 채점 AI 플러그인
 
-쓰고 있는 AI에게 말해서 채점 앱의 문제 등록, 채점 관리, 학생 통계를 처리합니다. **Codex, Antigravity, Claude Code**에 설치할 수 있고, claude.ai에도 연결됩니다.
+쓰고 있는 AI에게 말해서 채점 앱의 문제 등록, 채점 관리, 학생 통계를 처리합니다. **Codex, Antigravity, Claude Code**에 설치할 수 있고, claude.ai와 Gemini에도 연결됩니다.
 
 - 채점 앱: https://free-response-grader-demo.vercel.app
 - 연결 주소(MCP): `https://free-response-grader-demo.vercel.app/api/mcp`
@@ -114,6 +114,10 @@ agy plugin install https://github.com/acb0808/free-response-grader-claude
 ### claude.ai와 Claude 앱
 
 claude.ai 설정의 **커넥터**에서 커스텀 커넥터를 추가하고 연결 주소를 넣은 뒤 **연결**을 누릅니다. Team이나 Enterprise 요금제에서는 조직 소유자가 먼저 추가해야 할 수 있습니다.
+
+### Gemini
+
+컴퓨터로 gemini.google.com을 열고 설정의 **연결된 앱**에서 커스텀 앱을 추가해 연결 주소를 넣습니다. 추가한 뒤에는 휴대전화의 Gemini 앱에서도 쓸 수 있습니다. 개인 구글 계정이어야 하고, 구글이 나라와 계정에 따라 이 기능을 막아 둘 수 있습니다.
 
 ## 연결 끊기
 
